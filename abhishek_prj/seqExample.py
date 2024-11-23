@@ -70,7 +70,7 @@ print (model.summary())
 model.fit(X_train, y_train, batch_size=512, epochs=10, validation_data = (X_test, y_test))
 
 # Do predictions
-#Shift the window by 1 new prediction each time, re-run predictions on new window
+# Shift the window by 1 new prediction each time, re-run predictions on new window
 curr_frame = X_test[0]
 predicted = []
 for i in range(len(X_test)):
